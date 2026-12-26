@@ -1,0 +1,12 @@
+{
+  "name": "my-mods",
+  "owner": {
+    "name": "vtbossss"
+  },
+  "plugins": [
+    {
+      "name": "blurt-progress",
+      "source": "./"
+    }
+  ]
+}
